@@ -34,3 +34,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initial calculate
     calculateROI();
   });
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.plan-select').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const original = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = 'Opening…';
+            window.location.href = 'auth/index.html?plan=' + encodeURIComponent(btn.dataset.plan || 'growth');
+            setTimeout(() => { btn.disabled = false; btn.textContent = original; }, 2000);
+        });
+    });
+});

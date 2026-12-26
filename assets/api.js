@@ -187,7 +187,7 @@ async function api(path, options = {}) {
       unlocked: { val: 8, delta: 5.4 },
       reply_p50: 272, // 4:32
       cost_per_unlock: 1.02,
-      credits: 4,
+      credits: 3,
       funnel: [
         { label: 'Sourcing', n: 100, pct: 100 },
         { label: 'Outreach', n: 92, pct: 92 },

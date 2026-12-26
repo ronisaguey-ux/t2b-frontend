@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const resendText = document.getElementById('resend-text');
     const btnResend = document.getElementById('btn-resend');
     const toastSuccess = document.getElementById('toast-success');
+    const formOtp = document.getElementById('form-otp');
     
     // Add error container if absent
     let errorBox = document.getElementById('auth-error-msg');
@@ -30,6 +31,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let isSignUp = false;
     let timerInterval;
+    let verified = false;
+    const DEMO_CODE = '123456';
 
     const showError = (msg) => {
         errorBox.textContent = msg;
@@ -96,6 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
               viewIdentify.style.display = 'none';
               viewOtp.classList.remove('hidden');
               viewOtp.classList.add('flex');
+              fillOtp(DEMO_CODE);
               if (otpInputs && otpInputs.length > 0) {
                 setTimeout(() => otpInputs[0].focus(), 50);
               }
@@ -118,6 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
           viewOtp.classList.add('hidden');
           viewOtp.classList.remove('flex');
         }
+        verified = false;
         if (viewIdentify) {
           viewIdentify.style.display = 'flex';
           setTimeout(() => {
@@ -128,6 +133,29 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // OTP Input Logic
+    function fillOtp(code) {
+      otpInputs.forEach((input, i) => { input.value = code[i] || ''; });
+    }
+
+    function verifyOtp() {
+      if (verified) return;
+      const code = Array.from(otpInputs).map(i => i.value.trim()).join('');
+      if (code === DEMO_CODE) {
+        verified = true;
+        clearError();
+        showSuccess();
+      } else {
+        showError('Incorrect code — the demo code is 123456');
+      }
+    }
+
+    if (formOtp) {
+      formOtp.addEventListener('submit', (e) => {
+        e.preventDefault();
+        verifyOtp();
+      });
+    }
+
     otpInputs.forEach((input, index) => {
       input.addEventListener('input', (e) => {
         if (e.target.value.length === 1) {
@@ -135,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
             otpInputs[index + 1].focus();
           } else {
             input.blur();
-            showSuccess();
+            verifyOtp();
           }
         }
       });
@@ -177,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (btnResend) {
       btnResend.addEventListener('click', () => {
-        otpInputs.forEach(i => i.value = '');
+        fillOtp(DEMO_CODE);
         if (otpInputs.length > 0) otpInputs[0].focus();
         startTimer();
       });

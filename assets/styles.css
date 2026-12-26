@@ -3139,5 +3139,13 @@ video {
   .portal-tabs .tab-btn { flex: 1; height: 40px; justify-content: center; padding: 0 4px; font-size: 13px; }
   .portal-actions { gap: 8px; }
   .portal-avatar { display: none; }
-  .portal-main { padding-top: 128px; }
+  .portal-main { padding-top: 0; }
+}
+@media (max-width: 380px) {
+  .portal-header-row { padding-left: 12px; padding-right: 12px; column-gap: 8px; }
+  .portal-header-row > div:first-child { gap: 6px; }
+  .portal-header-row > div:first-child svg { height: 22px; }
+  .portal-header-row > div:first-child span { font-size: 16px; }
+  .portal-actions { gap: 6px; }
+  .portal-actions button, .portal-actions span { font-size: 11px; }
 }

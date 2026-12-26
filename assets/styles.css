@@ -1598,3 +1598,323 @@ video {
 }
 
 .border-none {
+  border-style: none;
+}
+
+.border-outline-variant {
+  --tw-border-opacity: 1;
+  border-color: rgb(67 71 75 / var(--tw-border-opacity, 1));
+}
+
+.border-outline-variant\/30 {
+  border-color: rgb(67 71 75 / 0.3);
+}
+
+.border-outline-variant\/50 {
+  border-color: rgb(67 71 75 / 0.5);
+}
+
+.border-primary {
+  --tw-border-opacity: 1;
+  border-color: rgb(209 229 244 / var(--tw-border-opacity, 1));
+}
+
+.border-primary\/30 {
+  border-color: rgb(209 229 244 / 0.3);
+}
+
+.border-secondary {
+  --tw-border-opacity: 1;
+  border-color: rgb(61 226 115 / var(--tw-border-opacity, 1));
+}
+
+.border-secondary\/20 {
+  border-color: rgb(61 226 115 / 0.2);
+}
+
+.border-secondary\/30 {
+  border-color: rgb(61 226 115 / 0.3);
+}
+
+.border-surface {
+  --tw-border-opacity: 1;
+  border-color: rgb(19 19 20 / var(--tw-border-opacity, 1));
+}
+
+.border-surface-container-high {
+  --tw-border-opacity: 1;
+  border-color: rgb(42 42 43 / var(--tw-border-opacity, 1));
+}
+
+.border-surface-container-lowest {
+  --tw-border-opacity: 1;
+  border-color: rgb(14 14 15 / var(--tw-border-opacity, 1));
+}
+
+.border-surface-highest {
+  --tw-border-opacity: 1;
+  border-color: rgb(52 53 54 / var(--tw-border-opacity, 1));
+}
+
+.border-transparent {
+  border-color: transparent;
+}
+
+.bg-background {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 19 20 / var(--tw-bg-opacity, 1));
+}
+
+.bg-error-container {
+  --tw-bg-opacity: 1;
+  background-color: rgb(147 0 10 / var(--tw-bg-opacity, 1));
+}
+
+.bg-inverse-primary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(78 97 110 / var(--tw-bg-opacity, 1));
+}
+
+.bg-on-error-container {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 218 214 / var(--tw-bg-opacity, 1));
+}
+
+.bg-on-secondary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 57 21 / var(--tw-bg-opacity, 1));
+}
+
+.bg-on-secondary\/10 {
+  background-color: rgb(0 57 21 / 0.1);
+}
+
+.bg-on-secondary\/20 {
+  background-color: rgb(0 57 21 / 0.2);
+}
+
+.bg-outline-variant {
+  --tw-bg-opacity: 1;
+  background-color: rgb(67 71 75 / var(--tw-bg-opacity, 1));
+}
+
+.bg-outline-variant\/30 {
+  background-color: rgb(67 71 75 / 0.3);
+}
+
+.bg-primary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 229 244 / var(--tw-bg-opacity, 1));
+}
+
+.bg-primary\/10 {
+  background-color: rgb(209 229 244 / 0.1);
+}
+
+.bg-secondary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(61 226 115 / var(--tw-bg-opacity, 1));
+}
+
+.bg-secondary\/10 {
+  background-color: rgb(61 226 115 / 0.1);
+}
+
+.bg-secondary\/20 {
+  background-color: rgb(61 226 115 / 0.2);
+}
+
+.bg-secondary\/30 {
+  background-color: rgb(61 226 115 / 0.3);
+}
+
+.bg-secondary\/5 {
+  background-color: rgb(61 226 115 / 0.05);
+}
+
+.bg-surface {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 19 20 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-container {
+  --tw-bg-opacity: 1;
+  background-color: rgb(32 31 32 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-container-high {
+  --tw-bg-opacity: 1;
+  background-color: rgb(42 42 43 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-container-highest {
+  --tw-bg-opacity: 1;
+  background-color: rgb(53 52 54 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-container-low {
+  --tw-bg-opacity: 1;
+  background-color: rgb(28 27 28 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-container-lowest {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 14 15 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-high {
+  --tw-bg-opacity: 1;
+  background-color: rgb(41 42 43 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-highest {
+  --tw-bg-opacity: 1;
+  background-color: rgb(52 53 54 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-low {
+  --tw-bg-opacity: 1;
+  background-color: rgb(27 28 28 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-lowest {
+  --tw-bg-opacity: 1;
+  background-color: rgb(13 14 15 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-lowest\/50 {
+  background-color: rgb(13 14 15 / 0.5);
+}
+
+.bg-surface-mid {
+  --tw-bg-opacity: 1;
+  background-color: rgb(31 32 32 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface-variant {
+  --tw-bg-opacity: 1;
+  background-color: rgb(53 52 54 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface\/80 {
+  background-color: rgb(19 19 20 / 0.8);
+}
+
+.bg-surface\/90 {
+  background-color: rgb(19 19 20 / 0.9);
+}
+
+.bg-tertiary-container\/10 {
+  background-color: rgb(227 192 164 / 0.1);
+}
+
+.bg-tertiary\/20 {
+  background-color: rgb(255 220 193 / 0.2);
+}
+
+.bg-gradient-to-b {
+  background-image: linear-gradient(to bottom, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-t {
+  background-image: linear-gradient(to top, var(--tw-gradient-stops));
+}
+
+.from-background {
+  --tw-gradient-from: #131314 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(19 19 20 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-primary {
+  --tw-gradient-from: #d1e5f4 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(209 229 244 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-primary\/5 {
+  --tw-gradient-from: rgb(209 229 244 / 0.05) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(209 229 244 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-surface-low {
+  --tw-gradient-from: #1b1c1c var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(27 28 28 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-tertiary\/10 {
+  --tw-gradient-from: rgb(255 220 193 / 0.1) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(255 220 193 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-transparent {
+  --tw-gradient-from: transparent var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(0 0 0 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.via-background\/50 {
+  --tw-gradient-to: rgb(19 19 20 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), rgb(19 19 20 / 0.5) var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.via-background\/80 {
+  --tw-gradient-to: rgb(19 19 20 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), rgb(19 19 20 / 0.8) var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.via-surface {
+  --tw-gradient-to: rgb(19 19 20 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #131314 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.to-background {
+  --tw-gradient-to: #131314 var(--tw-gradient-to-position);
+}
+
+.to-secondary {
+  --tw-gradient-to: #41e575 var(--tw-gradient-to-position);
+}
+
+.to-transparent {
+  --tw-gradient-to: transparent var(--tw-gradient-to-position);
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+.bg-center {
+  background-position: center;
+}
+
+.fill-current {
+  fill: currentColor;
+}
+
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.p-1 {
+  padding: 0.25rem;
+}
+
+.p-2 {
+  padding: 0.5rem;
+}
+
+.p-3 {
+  padding: 0.75rem;

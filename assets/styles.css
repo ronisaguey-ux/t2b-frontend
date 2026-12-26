@@ -3127,3 +3127,7 @@ video {
 @media (min-width: 640px) { .sm\:inline-block { display: inline-block !important; } }
 @media (min-width: 768px) { .md\:hidden { display: none !important; } }
 .btn-lg { font-size: 16px; padding: 14px 28px; }
+
+.top-16 { top: 4rem; }
+.z-40 { z-index: 40; }
+.z-30 { z-index: 30; }

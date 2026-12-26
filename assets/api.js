@@ -191,12 +191,12 @@ async function api(path, options = {}) {
       funnel: [
         { label: 'Sourcing', n: 100, pct: 100 },
         { label: 'Outreach', n: 92, pct: 92 },
-        { label: 'First reply', n: 74, pct: 80 },
-        { label: 'Qualified', n: 62, pct: 83 },
-        { label: 'TG upgrade', n: 45, pct: 72 },
-        { label: 'Buy intent', n: 21, pct: 46 },
-        { label: 'Payment', n: 12, pct: 57 },
-        { label: 'Unlocked', n: 8, pct: 66 }
+        { label: 'First reply', n: 74, pct: 74 },
+        { label: 'Qualified', n: 62, pct: 62 },
+        { label: 'TG upgrade', n: 45, pct: 45 },
+        { label: 'Buy intent', n: 21, pct: 21 },
+        { label: 'Payment', n: 12, pct: 12 },
+        { label: 'Unlocked', n: 8, pct: 8 }
       ]
     },
     '/api/leads': [

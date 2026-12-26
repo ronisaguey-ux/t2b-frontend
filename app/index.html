@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>T2B Portal — Contractor Dashboard</title>
+<meta name="description" content="Live lead pipeline, credits, and analytics for T2B Engine contractors."/>
+
+
+
+
+
+<link rel="stylesheet" href="../assets/styles.css"/>
+</head>
+<body class="bg-background font-body-md text-on-background">
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<div class="h-16 w-full px-gutter-desktop flex items-center justify-between">
+<div class="flex items-center gap-unit-md">
+<svg class="h-7 w-auto text-secondary fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 22h20L12 2zm0 3.8l6.1 12.2H5.9L12 5.8z"></path>
+</svg>
+<span class="font-headline-h3 text-[18px] text-on-surface tracking-tighter">T2B PORTAL</span>
+</div>
+<nav class="flex items-center h-full gap-unit-xl">
+<button class="tab-btn h-full flex items-center px-unit-sm transition-all text-secondary border-b-2 border-secondary" data-target="pipeline-view">Pipeline</button>
+<button class="tab-btn h-full flex items-center px-unit-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-target="dashboard-view">Dashboard</button>
+<button class="tab-btn h-full flex items-center px-unit-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-target="settings-view">Settings</button>
+</nav>
+<div class="flex items-center gap-unit-md">
+<div class="flex items-center gap-unit-xs px-unit-md py-unit-xs bg-surface-container rounded-full border border-outline-variant">
+<div class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(65,229,117,0.22)]"></div>
+<span class="font-label-mono text-caption text-on-surface uppercase" id="nav-credits">4 credits</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</div>
+<button class="text-caption font-bold text-on-surface-variant hover:text-error transition-colors">Sign out</button>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<span class="text-on-primary font-bold text-caption uppercase">JD</span>
+</div>
+</div>
+</div>
+<div class="h-10 w-full bg-surface-container-low border-b border-outline-variant overflow-x-auto hide-scrollbar flex items-center px-gutter-desktop gap-unit-xl">
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">1</span>
+<span class="text-[11px] text-on-surface font-label-mono uppercase">Account</span>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">2</span>
+<span class="text-[11px] text-on-surface font-label-mono uppercase">Verified</span>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">3</span>
+<span class="text-[11px] text-on-surface font-label-mono uppercase">Credits</span>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">4</span>
+<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">First Unlock</span>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">5</span>
+<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">Test Text</span>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">6</span>
+<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">Hot Lead</span>
+</div>
+</div>
+</header>
+<main class="relative pt-[104px] w-full min-h-screen bg-background">
+<!-- Trial Banner -->
+<div class="w-full bg-error-container text-on-error-container text-body-sm font-label-mono px-gutter-desktop py-unit-sm flex justify-center items-center gap-unit-md shadow-sm">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+<span>You have 3 credits remaining in your trial. Upgrade to keep unlocking leads.</span>
+<button id="upgrade-now" class="bg-on-error-container text-error-container px-unit-md py-unit-xs rounded text-caption font-bold ml-unit-xl hover:bg-white transition-colors">UPGRADE NOW</button>
+</div>
+<!-- Pipeline View -->
+<div class="tab-content active flex-col w-full h-full relative" id="pipeline-view">
+<div class="w-full px-gutter-desktop py-unit-lg flex flex-col gap-unit-lg">
+<!-- Toolbar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-unit-md">
+<div class="flex items-center gap-unit-md w-full md:w-auto">
+<div class="relative w-full md:w-64">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+<input class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm pl-10 focus:outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Search leads..." type="text"/>
+</div>
+<div class="relative w-full md:w-48 hidden md:block">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<select class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm appearance-none focus:outline-none focus:ring-2 focus:ring-secondary transition-all">
+<option>Sort: Most Recent</option>
+<option>Sort: Highest Score</option>
+<option>Sort: Needs Review</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-unit-sm overflow-x-auto hide-scrollbar pb-1 md:pb-0 w-full md:w-auto shrink-0">
+<button class="px-unit-md py-1.5 rounded-full bg-secondary text-on-secondary text-caption font-bold whitespace-nowrap">All</button>
+<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Hot</button>
+<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Warm</button>
+<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Nurture</button>
+<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Needs Review</button>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-unit-md w-full" id="leads-container">
+<!-- Populated by JS -->
+</div>
+</div>
+</div>
+<!-- Dashboard View -->
+<div class="tab-content flex-col w-full relative z-0" id="dashboard-view">
+<div class="px-gutter-desktop py-unit-lg flex flex-col gap-unit-xl max-w-container-max mx-auto w-full">
+<div class="flex flex-col gap-unit-sm">
+<h1 class="font-headline-h2 text-headline-h2 text-on-background">Performance Overview</h1>
+<p class="font-label-mono text-body-sm text-on-surface-variant">Last 30 Days // AUTO-GENERATED</p>
+</div>
+<!-- Metric Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-unit-md">
+<div class="bg-surface-container p-unit-md rounded-xl flex flex-col justify-between min-h-[140px] shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-unit-sm text-secondary-container opacity-50 group-hover:opacity-100 transition-opacity">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+</div>
+<span class="font-label-mono text-caption text-on-surface-variant uppercase tracking-wider">Leads In</span>
+<div class="flex items-baseline gap-unit-sm mt-unit-auto">
+<span class="font-headline-h1-mobile text-headline-h1-mobile text-on-surface" data-metric="leads_in">---</span>
+<span class="font-label-mono text-caption text-secondary flex items-center"><svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7M12 19V5"/></svg> <span id="leads-in-delta">--</span>%</span>
+</div>
+</div>
+<!-- Add other metric cards similarly... -->
+<div class="bg-surface-container p-unit-md rounded-xl flex flex-col justify-between min-h-[140px] shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary rounded-l-xl"></div>
+<div class="absolute top-0 right-0 p-unit-sm text-secondary-container opacity-50 group-hover:opacity-100 transition-opacity">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+</div>
+<span class="font-label-mono text-caption text-on-surface-variant uppercase tracking-wider ml-unit-xs">Unlocked Leads</span>
+<div class="flex items-baseline gap-unit-sm mt-unit-auto ml-unit-xs">
+<span class="font-headline-h1-mobile text-headline-h1-mobile text-on-surface" data-metric="unlocked">---</span>
+<span class="font-label-mono text-caption text-secondary flex items-center"><svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7M12 19V5"/></svg> <span id="unlocked-delta">--</span>%</span>
+</div>
+</div>
+<!-- ... -->
+</div>
+<!-- Funnel & Churn (simplified for brevity in this mock) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-unit-lg">
+<div class="lg:col-span-2 bg-surface-container rounded-xl shadow-sm p-unit-lg flex flex-col gap-unit-md relative overflow-hidden">
+<h3 class="font-headline-h3 text-on-surface">Pipeline Funnel</h3>
+<div class="flex flex-col gap-2 w-full" id="funnel-container">
+<!-- Populated by JS -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings View (Stub) -->
+<div class="tab-content flex-col w-full relative z-0" id="settings-view">
+<div class="px-gutter-desktop py-unit-lg flex flex-col gap-unit-xl max-w-container-max mx-auto w-full">
+<h1 class="font-headline-h2 text-headline-h2 text-on-background">Settings</h1>
+<p class="text-on-surface-variant">Settings configuration here.</p>
+</div>
+</div>
+</main>
+
+<script type="module" src="../assets/js/app_index.js"></script>
+<script src="../assets/demo-mock.js"></script>
+</body></html>

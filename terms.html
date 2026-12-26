@@ -11,27 +11,42 @@
 
 
 <link rel="stylesheet" href="assets/styles.css"/>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg"/>
 </head>
 <body class="bg-background font-body-md text-on-background">
 <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant">
 <div class="h-16 max-w-container-max mx-auto px-gutter-desktop flex items-center justify-between">
 <div class="flex items-center gap-unit-md">
 <img alt="T2B Chevron Logo" class="h-8 w-auto object-contain" src="assets/logo.svg"/>
-<span class="font-headline-h3 text-headline-h3 tracking-tight text-on-surface">T2B ENGINE</span>
+<span class="font-headline-h3 text-headline-h3 tracking-tight text-on-surface whitespace-nowrap">T2B ENGINE</span>
 </div>
 <nav class="hidden md:flex items-center gap-unit-xl">
-<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Overview</a>
-<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a>
-<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a>
-<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="index.html">Overview</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="how_it_works.html">How It Works</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="pricing.html">Pricing</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="contact.html">Contact</a>
 </nav>
-<div class="flex items-center gap-unit-md">
-<a class="px-unit-md py-unit-xs text-caption font-medium border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all" data-path="login" href="#">Sign In</a>
-<a class="px-unit-md py-unit-xs text-caption font-medium bg-secondary text-on-secondary rounded-lg shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:brightness-110 transition-all" data-path="pipeline" href="#">Launch App</a>
-<div class="avatar">CR</div>
+<div class="flex items-center gap-unit-md whitespace-nowrap">
+<button id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-outline-variant text-on-surface" aria-label="Open menu" aria-expanded="false" onclick="var m=document.getElementById('mobile-menu');var h=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!h));">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+
+<a class="hidden sm:inline-block px-unit-md py-unit-xs text-caption font-medium border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all" data-path="login" href="auth/index.html">Sign In</a>
+<a class="px-unit-md py-unit-xs text-caption font-medium bg-secondary text-on-secondary rounded-lg shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:brightness-110 transition-all" data-path="pipeline" href="auth/index.html">Launch App</a>
+
 </div>
 </div>
 </header>
+<div id="mobile-menu" class="hidden md:hidden fixed top-16 left-0 w-full z-40 bg-surface border-b border-outline-variant shadow-xl">
+<nav class="flex flex-col px-gutter-desktop py-unit-md gap-unit-xs">
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="index.html">Overview</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="how_it_works.html">How It Works</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="pricing.html">Pricing</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="contact.html">Contact</a>
+<a class="text-body-md text-secondary font-medium py-2 border-t border-outline-variant mt-2" href="auth/index.html">Sign In / Launch App</a>
+</nav>
+</div>
+
 <main class="w-full pt-16 bg-background">
 <div class="flex flex-col w-full px-gutter-mobile md:px-gutter-desktop py-unit-xl gap-unit-xl">
 <div class="flex flex-col gap-unit-md items-center text-center max-w-container-max mx-auto w-full">
@@ -117,17 +132,17 @@
 </div>
 <div class="flex flex-col gap-unit-sm">
 <h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Navigation</h4>
-<a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Documentation</a>
-<a class="text-caption text-on-surface-variant hover:text-secondary" href="#">API Status</a>
-<a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Changelog</a>
+<a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Documentation</a>
+<a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">API Status</a>
+<a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Changelog</a>
 </div>
 <div class="flex flex-col gap-unit-sm">
 <h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Legal</h4>
-<a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Terms of Service</a>
-<a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Terms of Service</a>
+<a class="text-caption text-on-surface-variant hover:text-secondary" href="terms.html">Terms of Service</a>
+<a class="text-caption text-on-surface-variant hover:text-secondary" href="terms.html">Terms of Service</a>
 </div>
 </div>
-<div class="max-w-container-max mx-auto px-gutter-desktop mt-unit-xl pt-unit-md border-t border-outline-variant/30 text-center text-caption text-on-surface-variant">© 2024 T2B Engine. Technical Industrial Protocol.</div>
+<div class="max-w-container-max mx-auto px-gutter-desktop mt-unit-xl pt-unit-md border-t border-outline-variant/30 text-center text-caption text-on-surface-variant">© 2026 T2B Engine. Technical Industrial Protocol.</div>
 </footer>
 <script src="assets/demo-mock.js"></script>
 </body></html>

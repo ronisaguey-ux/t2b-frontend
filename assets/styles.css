@@ -3120,3 +3120,10 @@ video {
 .font-label-mono, .font-mono {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
+
+/* Audit fixes: utility gaps used by markup */
+.hide-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .sm\:inline-block { display: inline-block !important; } }
+@media (min-width: 768px) { .md\:hidden { display: none !important; } }
+.btn-lg { font-size: 16px; padding: 14px 28px; }

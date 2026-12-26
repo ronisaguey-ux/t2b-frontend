@@ -5,7 +5,22 @@
 <meta name="description" content="Text-to-lead pipeline: AI qualified roofing leads delivered in minutes, not hours."/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 
 <link rel="stylesheet" href="assets/styles.css"/>
-</head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant"><div class="h-16 max-w-container-max mx-auto px-gutter-desktop flex items-center justify-between"><div class="flex items-center gap-unit-md"><img alt="T2B Chevron Logo" class="h-8 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-headline-h3 tracking-tight text-on-surface">T2B ENGINE</span></div><nav class="hidden md:flex items-center gap-unit-xl"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="index.html">Overview</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors font-bold text-on-surface" data-path="how-it-works" href="how_it_works.html">How It Works</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="pricing.html">Pricing</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="contact.html">Contact</a></nav><div class="flex items-center gap-unit-md"><a class="px-unit-md py-unit-xs text-caption font-medium border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all" data-path="login" href="login.html">Sign In</a><a class="px-unit-md py-unit-xs text-caption font-medium bg-secondary text-on-secondary rounded-lg shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:brightness-110 transition-all" data-path="pipeline" href="app/index.html">Launch App</a><div class="avatar">CR</div></div></div></header><main class="w-full pt-16 bg-background"><div class="flex flex-col w-full">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg"/>
+</head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant"><div class="h-16 max-w-container-max mx-auto px-gutter-desktop flex items-center justify-between"><div class="flex items-center gap-unit-md"><img alt="T2B Chevron Logo" class="h-8 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-headline-h3 tracking-tight text-on-surface whitespace-nowrap">T2B ENGINE</span></div><nav class="hidden md:flex items-center gap-unit-xl"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="index.html">Overview</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors font-bold text-on-surface" data-path="how-it-works" href="how_it_works.html">How It Works</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="pricing.html">Pricing</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="contact.html">Contact</a></nav><div class="flex items-center gap-unit-md whitespace-nowrap">
+<button id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-outline-variant text-on-surface" aria-label="Open menu" aria-expanded="false" onclick="var m=document.getElementById('mobile-menu');var h=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!h));">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+<a class="hidden sm:inline-block px-unit-md py-unit-xs text-caption font-medium border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all" data-path="login" href="auth/index.html">Sign In</a><a class="px-unit-md py-unit-xs text-caption font-medium bg-secondary text-on-secondary rounded-lg shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:brightness-110 transition-all" data-path="pipeline" href="auth/index.html">Launch App</a></div></div></header>
+<div id="mobile-menu" class="hidden md:hidden fixed top-16 left-0 w-full z-40 bg-surface border-b border-outline-variant shadow-xl">
+<nav class="flex flex-col px-gutter-desktop py-unit-md gap-unit-xs">
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="index.html">Overview</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="how_it_works.html">How It Works</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="pricing.html">Pricing</a>
+<a class="text-body-md text-on-surface hover:text-secondary py-2" href="contact.html">Contact</a>
+<a class="text-body-md text-secondary font-medium py-2 border-t border-outline-variant mt-2" href="auth/index.html">Sign In / Launch App</a>
+</nav>
+</div>
+<main class="w-full pt-16 bg-background"><div class="flex flex-col w-full">
 <!-- Hero Section -->
 <section class="w-full relative px-gutter-desktop py-unit-xl md:py-[120px] bg-background flex justify-center items-center overflow-hidden">
 <div class="absolute inset-0 pointer-events-none opacity-20">
@@ -27,7 +42,7 @@
                 The industrial protocol for autonomous intelligence processing.
             </p>
 <div class="flex flex-wrap justify-center gap-unit-sm">
-<button class="bg-secondary text-on-secondary px-unit-lg py-unit-sm rounded font-label-mono text-label-mono shadow-[0_0_20px_rgba(0,0,0,0.35)] hover:bg-secondary-container transition-colors duration-200 uppercase tracking-widest">
+<button class="bg-secondary text-on-secondary px-unit-lg py-unit-sm rounded font-label-mono text-label-mono shadow-[0_0_20px_rgba(0,0,0,0.35)] hover:bg-secondary-container transition-colors duration-200 uppercase tracking-widest" onclick="location.href='auth/index.html'">
                     Start Protocol
                 </button>
 </div>
@@ -250,7 +265,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">How fast is the setup?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">Initialization completes in under 5 minutes.</p>
@@ -259,7 +274,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">What if I run out of credits?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">The system will prompt for immediate reallocation of resources.</p>
@@ -268,7 +283,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">Do unused credits roll over?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">Negative. Resources expire at the end of the temporal cycle to maintain efficiency.</p>
@@ -278,7 +293,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">Is the data encrypted?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">Yes, employing end-to-end industrial standard cryptography.</p>
@@ -287,7 +302,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">Can I integrate via API?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">Full REST API access is granted upon higher tier authorization.</p>
@@ -296,7 +311,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">What is the uptime guarantee?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">99.99% operational readiness.</p>
@@ -305,7 +320,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">Are custom webhooks supported?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">Yes, configure endpoints in the control panel.</p>
@@ -314,7 +329,7 @@
 <div class="bg-surface-low rounded-lg shadow-sm border border-outline-variant/30 overflow-hidden">
 <button class="w-full text-left px-unit-md py-unit-sm flex justify-between items-center focus:outline-none hover:bg-surface-container-low transition-colors duration-200" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.icon').classList.toggle('rotate-180')">
 <span class="font-headline-h3 text-[16px] text-on-surface font-bold">How are leads graded?</span>
-<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+<svg class="w-4 h-4 inline-block icon transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </button>
 <div class="px-unit-md pb-unit-sm hidden">
 <p class="font-body-sm text-body-sm text-on-surface-variant">A proprietary heuristic engine analyzes intent vectors.</p>
@@ -322,12 +337,12 @@
 </div>
 </div>
 <div class="mt-unit-xl flex justify-center">
-<button class="bg-surface-high border border-outline-variant text-on-surface px-unit-lg py-unit-sm rounded font-label-mono text-label-mono hover:bg-surface-highest transition-colors duration-200 uppercase tracking-widest flex items-center gap-2">
+<button class="bg-surface-high border border-outline-variant text-on-surface px-unit-lg py-unit-sm rounded font-label-mono text-label-mono hover:bg-surface-highest transition-colors duration-200 uppercase tracking-widest flex items-center gap-2" onclick="location.href='pricing.html'">
                     See plans
                     <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
 </button>
 </div>
 </div>
 </section>
-</div></main><footer class="w-full bg-surface-container-lowest py-unit-xl border-t border-outline-variant"><div class="max-w-container-max mx-auto px-gutter-desktop grid grid-cols-1 md:grid-cols-4 gap-unit-xl"><div class="col-span-1 md:col-span-2 flex flex-col gap-unit-md"><div class="flex items-center gap-unit-sm"><img alt="T2B Chevron Logo" class="h-6 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-body-md font-bold text-on-surface">T2B ENGINE</span></div><p class="text-caption text-on-surface-variant max-w-xs">High-performance industrial data processing for autonomous intelligence ecosystems.</p></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Navigation</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Documentation</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">API Status</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Changelog</a></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Legal</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="privacy.html">Privacy Policy</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="terms.html">Terms of Service</a></div></div><div class="max-w-container-max mx-auto px-gutter-desktop mt-unit-xl pt-unit-md border-t border-outline-variant/30 text-center text-caption text-on-surface-variant">© 2024 T2B Engine. Technical Industrial Protocol.</div></footer><script src="assets/demo-mock.js"></script>
+</div></main><footer class="w-full bg-surface-container-lowest py-unit-xl border-t border-outline-variant"><div class="max-w-container-max mx-auto px-gutter-desktop grid grid-cols-1 md:grid-cols-4 gap-unit-xl"><div class="col-span-1 md:col-span-2 flex flex-col gap-unit-md"><div class="flex items-center gap-unit-sm"><img alt="T2B Chevron Logo" class="h-6 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-body-md font-bold text-on-surface">T2B ENGINE</span></div><p class="text-caption text-on-surface-variant max-w-xs">High-performance industrial data processing for autonomous intelligence ecosystems.</p></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Navigation</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Documentation</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">API Status</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="how_it_works.html">Changelog</a></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Legal</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="privacy.html">Privacy Policy</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="terms.html">Terms of Service</a></div></div><div class="max-w-container-max mx-auto px-gutter-desktop mt-unit-xl pt-unit-md border-t border-outline-variant/30 text-center text-caption text-on-surface-variant">© 2026 T2B Engine. Technical Industrial Protocol.</div></footer><script src="assets/demo-mock.js"></script>
 </body></html>

@@ -297,8 +297,9 @@ async function loadData() {
                     barWrap.className = 'flex-grow h-8 bg-surface-highest relative overflow-hidden rounded';
 
                     const barFill = document.createElement('div');
-                    barFill.className = 'absolute top-0 left-0 h-full bg-surface-variant';
+                    barFill.className = 'absolute top-0 left-0 h-full bg-secondary';
                     barFill.style.width = `${f.pct}%`;
+                    barFill.style.opacity = '0.8';
 
                     barWrap.appendChild(barFill);
 

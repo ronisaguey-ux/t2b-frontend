@@ -14,27 +14,27 @@
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"/>
 </head>
 <body class="bg-background font-body-md text-on-background">
-<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
-<div class="h-16 w-full px-gutter-desktop flex items-center justify-between">
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant" id="portal-header">
+<div class="portal-header-row h-16 w-full px-gutter-desktop flex items-center justify-between">
 <div class="flex items-center gap-unit-md">
 <svg class="h-7 w-auto text-secondary fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 <path d="M12 2L2 22h20L12 2zm0 3.8l6.1 12.2H5.9L12 5.8z"></path>
 </svg>
-<span class="font-headline-h3 text-[18px] text-on-surface tracking-tighter">T2B PORTAL</span>
+<span class="font-headline-h3 text-[18px] text-on-surface tracking-tighter whitespace-nowrap">T2B PORTAL</span>
 </div>
-<nav class="flex items-center h-full gap-unit-xl">
+<nav class="portal-tabs flex items-center h-full gap-unit-xl">
 <button class="tab-btn h-full flex items-center px-unit-sm transition-all text-secondary border-b-2 border-secondary" data-target="pipeline-view">Pipeline</button>
 <button class="tab-btn h-full flex items-center px-unit-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-target="dashboard-view">Dashboard</button>
 <button class="tab-btn h-full flex items-center px-unit-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-target="settings-view">Settings</button>
 </nav>
-<div class="flex items-center gap-unit-md">
-<div class="flex items-center gap-unit-xs px-unit-md py-unit-xs bg-surface-container rounded-full border border-outline-variant">
+<div class="portal-actions flex items-center gap-unit-md">
+<div class="flex items-center gap-unit-xs px-unit-sm md:px-unit-md py-unit-xs bg-surface-container rounded-full border border-outline-variant whitespace-nowrap">
 <div class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(65,229,117,0.22)]"></div>
-<span class="font-label-mono text-caption text-on-surface uppercase" id="nav-credits">4 credits</span>
+<span class="font-label-mono text-caption text-on-surface uppercase" id="nav-credits">3 credits</span>
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </div>
-<button class="text-caption font-bold text-on-surface-variant hover:text-error transition-colors" id="sign-out-btn">Sign out</button>
-<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<button class="text-caption font-bold text-on-surface-variant hover:text-error transition-colors whitespace-nowrap" id="sign-out-btn">Sign out</button>
+<div class="portal-avatar w-8 h-8 rounded-full bg-primary flex items-center justify-center">
 <span class="text-on-primary font-bold text-caption uppercase">JD</span>
 </div>
 </div>
@@ -66,7 +66,7 @@
 </div>
 </div>
 </header>
-<main class="relative pt-[104px] w-full min-h-screen bg-background">
+<main class="portal-main relative pt-[104px] w-full min-h-screen bg-background">
 <!-- Trial Banner -->
 <div class="w-full bg-error-container text-on-error-container text-body-sm font-label-mono px-gutter-desktop py-unit-sm flex justify-center items-center gap-unit-md shadow-sm">
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>

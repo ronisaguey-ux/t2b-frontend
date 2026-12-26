@@ -78,7 +78,7 @@ function sortLeads(list) {
     const copy = list.slice();
     if (state.sort === 'score') copy.sort((a, b) => (b.score || 0) - (a.score || 0));
     else if (state.sort === 'review') copy.sort((a, b) => Number(Boolean(b.needs_review)) - Number(Boolean(a.needs_review)));
-    else copy.sort((a, b) => (a.recency_min || 0) - (b.recency_min || 0));
+    else copy.sort((a, b) => (a.recency_min ?? Infinity) - (b.recency_min ?? Infinity));
     return copy;
 }
 
@@ -147,7 +147,7 @@ function buildLeadCard(lead) {
 
     const recency = document.createElement('span');
     recency.className = 'text-caption text-on-surface-variant font-label-mono';
-    recency.textContent = `${lead.recency_min || 0} mins ago`;
+    recency.textContent = lead.recency_min != null ? `${lead.recency_min} mins ago` : 'just now';
     idCol.appendChild(recency);
 
     const scoreCol = document.createElement('div');

@@ -249,6 +249,8 @@ async function api(path, options = {}) {
     '/api/leads/intake': { ok: true, id: 'L-DEMO' }
   };
   if (path in EXTRA) { await new Promise(r => setTimeout(r, 250)); return EXTRA[path]; }
+  const unlockMatch = /^\/api\/leads\/([^/]+)\/unlock$/.exec(path);
+  if (unlockMatch) { await new Promise(r => setTimeout(r, 250)); return { ok: true, id: unlockMatch[1], unlocked: true }; }
   if (!(path in MOCK_DATA)) throw new Error('No mock data for ' + path);
   return MOCK_DATA[path];
 }

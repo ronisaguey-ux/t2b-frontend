@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<title>T2B Engine — Contractor Login</title>
+<meta name="description" content="Contractor portal sign in."/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<link rel="stylesheet" href="../assets/styles.css"/>
+</head><body class="bg-background font-body-md text-on-background flex items-center justify-center min-h-screen"><main class="w-full max-w-md"><div class="flex flex-col w-full h-full items-center justify-center p-gutter-mobile md:p-gutter-desktop min-h-[calc(100vh-64px)] relative overflow-hidden">
+<!-- Decorative Background Grid -->
+<div class="absolute inset-0 pointer-events-none opacity-20">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path class="text-outline-variant" d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<!-- Ambient Glow -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- Main Auth Container -->
+<div class="relative w-full max-w-[420px] bg-surface-low rounded-xl shadow-2xl overflow-hidden transition-all duration-500 ease-[cubic-bezier(0.2,0.8,0.2,1)] z-10" id="auth-container">
+<!-- Top Accent Bar -->
+<div class="h-1 w-full bg-gradient-to-r from-primary to-secondary"></div>
+<div class="p-unit-lg md:p-unit-xl relative">
+<!-- Logo/Brand Mark -->
+<div class="mb-unit-xl flex justify-center">
+<svg fill="none" height="48" viewbox="0 0 48 48" width="48" xmlns="http://www.w3.org/2000/svg">
+<rect fill="var(--color-primary)" height="14" width="14" x="8" y="8"></rect>
+<rect fill="var(--color-secondary)" height="14" width="14" x="26" y="8"></rect>
+<rect fill="var(--color-secondary)" height="14" width="14" x="8" y="26"></rect>
+<path d="M26 26H40V40H26V26Z" fill="var(--color-primary)"></path>
+</svg>
+</div>
+<!-- View: Identify (Step 1) -->
+<div class="flex flex-col w-full transition-opacity duration-300" id="view-identify">
+<!-- Mode Toggle -->
+<div class="flex p-1 mb-unit-lg bg-surface-container rounded-lg">
+<button class="flex-1 py-2 text-center rounded-md bg-surface-high text-on-surface font-body-sm font-[500] transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" id="toggle-signin">Sign in</button>
+<button class="flex-1 py-2 text-center rounded-md text-on-surface-variant font-body-sm transition-colors hover:text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="toggle-signup">Create account</button>
+</div>
+<form class="space-y-unit-md flex flex-col" id="form-identify">
+<div class="flex flex-col space-y-unit-xs">
+<label class="font-label-mono text-caption text-on-surface-variant uppercase tracking-wider" for="email">Email Address</label>
+<div class="relative">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+<input class="w-full bg-surface-mid text-on-surface font-label-mono text-body-sm py-3 pl-10 pr-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none placeholder-outline-variant" id="email" placeholder="system@operator.com" required="" type="email"/>
+</div>
+</div>
+<div class="flex flex-col space-y-unit-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-mono text-caption text-on-surface-variant uppercase tracking-wider" for="password">Password</label>
+<a class="font-label-mono text-caption text-primary hover:text-primary-fixed transition-colors" href="#">Forgot?</a>
+</div>
+<div class="relative">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+<input class="w-full bg-surface-mid text-on-surface font-label-mono text-body-sm py-3 pl-10 pr-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none placeholder-outline-variant" id="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<div class="pt-unit-sm">
+<button class="w-full bg-secondary text-on-secondary font-label-mono text-body-md font-[700] py-3 rounded-lg hover:bg-secondary-fixed transition-all active:scale-[0.98] shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:shadow-[0_0_25px_rgba(0,0,0,0.4)] min-h-[44px] flex items-center justify-center space-x-2" id="btn-submit" type="submit">
+<span id="btn-text">Sign in</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+</div>
+</form>
+</div>
+<!-- View: OTP (Step 2) -->
+<div class="hidden flex-col w-full absolute top-0 left-0 p-unit-lg md:p-unit-xl h-full bg-surface-low z-20" id="view-otp">
+<button class="absolute top-unit-lg left-unit-lg text-on-surface-variant hover:text-on-surface transition-colors p-2 -ml-2 rounded-full hover:bg-surface-container focus:outline-none focus:ring-2 focus:ring-secondary" id="btn-back">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+</button>
+<div class="mt-unit-xl pt-unit-md flex flex-col items-center text-center">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="1.5"/><circle cx="12" cy="6" r="1.5"/><circle cx="18" cy="6" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="6" cy="18" r="1.5"/><circle cx="12" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg>
+<h2 class="font-headline-h3 text-headline-h3 text-on-surface mb-2">Verify Access</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[280px]">We texted a 6-digit code to <br/><strong class="text-on-surface font-label-mono">+1 (555) 123-4567</strong>.</p>
+</div>
+<form class="mt-unit-lg flex flex-col items-center" id="form-otp">
+<div class="flex space-x-2 justify-center w-full mb-unit-lg" id="otp-inputs">
+<!-- 6x Inputs -->
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+<input class="w-[48px] h-[60px] md:w-[56px] md:h-[68px] bg-surface-mid text-on-surface font-label-mono text-headline-h2 text-center rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-shadow border-none caret-secondary" inputmode="numeric" maxlength="1" type="text"/>
+</div>
+<div class="text-center font-label-mono text-caption text-on-surface-variant">
+<span id="resend-text">Resend code in <span class="text-secondary" id="countdown">00:30</span></span>
+<button class="hidden text-primary hover:text-primary-fixed underline focus:outline-none" id="btn-resend" type="button">Resend Code</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- Success Toast (Hidden) -->
+<div class="fixed bottom-gutter-mobile md:bottom-gutter-desktop left-1/2 -translate-x-1/2 translate-y-[150%] bg-surface-high text-on-surface px-unit-lg py-unit-md rounded-full shadow-xl border border-secondary/30 flex items-center space-x-3 transition-transform duration-500 ease-out z-50" id="toast-success">
+<div class="w-8 h-8 rounded-full bg-secondary/20 flex items-center justify-center">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="font-label-mono text-body-sm">Trial started — 3 credits loaded</span>
+</div>
+</div>
+</main><script type="module" src="../assets/js/auth_index.js"></script>
+<script src="../assets/demo-mock.js"></script>
+</body></html>

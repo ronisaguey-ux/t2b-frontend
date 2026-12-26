@@ -11,6 +11,7 @@
 
 
 <link rel="stylesheet" href="../assets/styles.css"/>
+<link rel="icon" type="image/svg+xml" href="../assets/logo.svg"/>
 </head>
 <body class="bg-background font-body-md text-on-background">
 <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
@@ -32,36 +33,36 @@
 <span class="font-label-mono text-caption text-on-surface uppercase" id="nav-credits">4 credits</span>
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </div>
-<button class="text-caption font-bold text-on-surface-variant hover:text-error transition-colors">Sign out</button>
+<button class="text-caption font-bold text-on-surface-variant hover:text-error transition-colors" id="sign-out-btn">Sign out</button>
 <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
 <span class="text-on-primary font-bold text-caption uppercase">JD</span>
 </div>
 </div>
 </div>
-<div class="h-10 w-full bg-surface-container-low border-b border-outline-variant overflow-x-auto hide-scrollbar flex items-center px-gutter-desktop gap-unit-xl">
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">1</span>
-<span class="text-[11px] text-on-surface font-label-mono uppercase">Account</span>
+<div class="h-10 w-full bg-surface-container-low border-b border-outline-variant overflow-x-auto hide-scrollbar flex items-center px-gutter-desktop gap-unit-xl" id="steps-bar">
+<div class="flex items-center gap-unit-sm shrink-0" data-step="account">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">1</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">Account</span>
 </div>
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">2</span>
-<span class="text-[11px] text-on-surface font-label-mono uppercase">Verified</span>
+<div class="flex items-center gap-unit-sm shrink-0" data-step="verified">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">2</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">Verified</span>
 </div>
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-bold">3</span>
-<span class="text-[11px] text-on-surface font-label-mono uppercase">Credits</span>
+<div class="flex items-center gap-unit-sm shrink-0" data-step="credits">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">3</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">Credits</span>
 </div>
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">4</span>
-<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">First Unlock</span>
+<div class="flex items-center gap-unit-sm shrink-0" data-step="unlock">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">4</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">First Unlock</span>
 </div>
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">5</span>
-<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">Test Text</span>
+<div class="flex items-center gap-unit-sm shrink-0" data-step="text">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">5</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">Test Message</span>
 </div>
-<div class="flex items-center gap-unit-sm shrink-0">
-<span class="text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">6</span>
-<span class="text-[11px] text-on-surface-variant font-label-mono uppercase">Hot Lead</span>
+<div class="flex items-center gap-unit-sm shrink-0" data-step="hot">
+<span class="step-num text-[10px] px-1.5 py-0.5 rounded bg-outline-variant text-on-surface-variant font-bold">6</span>
+<span class="step-label text-[11px] text-on-surface-variant font-label-mono uppercase">Hot Lead</span>
 </div>
 </div>
 </header>
@@ -69,7 +70,7 @@
 <!-- Trial Banner -->
 <div class="w-full bg-error-container text-on-error-container text-body-sm font-label-mono px-gutter-desktop py-unit-sm flex justify-center items-center gap-unit-md shadow-sm">
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-<span>You have 3 credits remaining in your trial. Upgrade to keep unlocking leads.</span>
+<span id="trial-banner-text">You have 3 credits remaining in your trial. Upgrade to keep unlocking leads.</span>
 <button id="upgrade-now" class="bg-on-error-container text-error-container px-unit-md py-unit-xs rounded text-caption font-bold ml-unit-xl hover:bg-white transition-colors">UPGRADE NOW</button>
 </div>
 <!-- Pipeline View -->
@@ -80,23 +81,23 @@
 <div class="flex items-center gap-unit-md w-full md:w-auto">
 <div class="relative w-full md:w-64">
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-<input class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm pl-10 focus:outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Search leads..." type="text"/>
+<input class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm pl-10 focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="lead-search" placeholder="Search leads..." type="text"/>
 </div>
 <div class="relative w-full md:w-48 hidden md:block">
 <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-<select class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm appearance-none focus:outline-none focus:ring-2 focus:ring-secondary transition-all">
-<option>Sort: Most Recent</option>
-<option>Sort: Highest Score</option>
-<option>Sort: Needs Review</option>
+<select class="w-full bg-surface-mid rounded text-body-sm text-on-surface px-unit-md py-unit-sm appearance-none focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="lead-sort">
+<option value="recent">Sort: Most Recent</option>
+<option value="score">Sort: Highest Score</option>
+<option value="review">Sort: Needs Review</option>
 </select>
 </div>
 </div>
-<div class="flex items-center gap-unit-sm overflow-x-auto hide-scrollbar pb-1 md:pb-0 w-full md:w-auto shrink-0">
-<button class="px-unit-md py-1.5 rounded-full bg-secondary text-on-secondary text-caption font-bold whitespace-nowrap">All</button>
-<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Hot</button>
-<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Warm</button>
-<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Nurture</button>
-<button class="px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap">Needs Review</button>
+<div class="flex items-center gap-unit-sm overflow-x-auto hide-scrollbar pb-1 md:pb-0 w-full md:w-auto shrink-0" id="lead-filters">
+<button class="filter-btn px-unit-md py-1.5 rounded-full bg-secondary text-on-secondary text-caption font-bold whitespace-nowrap" data-band="all">All</button>
+<button class="filter-btn px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap" data-band="hot">Hot</button>
+<button class="filter-btn px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap" data-band="warm">Warm</button>
+<button class="filter-btn px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap" data-band="nurture">Nurture</button>
+<button class="filter-btn px-unit-md py-1.5 rounded-full bg-surface-mid text-on-surface-variant text-caption font-bold hover:bg-surface-high transition-colors whitespace-nowrap" data-band="review">Needs Review</button>
 </div>
 </div>
 <!-- Grid -->
@@ -149,11 +150,53 @@
 </div>
 </div>
 </div>
-<!-- Settings View (Stub) -->
+<!-- Settings View -->
 <div class="tab-content flex-col w-full relative z-0" id="settings-view">
 <div class="px-gutter-desktop py-unit-lg flex flex-col gap-unit-xl max-w-container-max mx-auto w-full">
+<div>
 <h1 class="font-headline-h2 text-headline-h2 text-on-background">Settings</h1>
-<p class="text-on-surface-variant">Settings configuration here.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Company profile and lead notification preferences.</p>
+</div>
+<form class="flex flex-col gap-unit-lg max-w-[640px]" id="settings-form">
+<div class="bg-surface-container rounded-xl p-unit-lg flex flex-col gap-unit-md">
+<h2 class="font-headline-h3 text-headline-h3 text-on-surface">Business profile</h2>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="settings-company">Company name</label>
+<input class="w-full bg-surface-mid text-on-surface font-body-md p-3 rounded-lg outline-none focus:ring-2 focus:ring-secondary/50" id="settings-company" name="company" type="text" value="Austin Roofing Co."/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="settings-name">Contact name</label>
+<input class="w-full bg-surface-mid text-on-surface font-body-md p-3 rounded-lg outline-none focus:ring-2 focus:ring-secondary/50" id="settings-name" name="name" type="text" value="John Doe"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="settings-email">Email</label>
+<input class="w-full bg-surface-mid text-on-surface font-body-md p-3 rounded-lg outline-none focus:ring-2 focus:ring-secondary/50" id="settings-email" name="email" type="text" value="demo@example.com"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="settings-phone">Phone</label>
+<input class="w-full bg-surface-mid text-on-surface font-body-md p-3 rounded-lg outline-none focus:ring-2 focus:ring-secondary/50" id="settings-phone" name="phone" type="text" value="+1 (555) 123-4567"/>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-unit-lg flex flex-col gap-unit-md">
+<h2 class="font-headline-h3 text-headline-h3 text-on-surface">Notifications</h2>
+<label class="flex items-center gap-3 text-body-sm text-on-surface cursor-pointer">
+<input class="w-4 h-4" id="settings-notify-leads" type="checkbox" checked/>
+New lead alerts
+</label>
+<label class="flex items-center gap-3 text-body-sm text-on-surface cursor-pointer">
+<input class="w-4 h-4" id="settings-notify-sms" type="checkbox" checked/>
+SMS follow-up reminders
+</label>
+<label class="flex items-center gap-3 text-body-sm text-on-surface cursor-pointer">
+<input class="w-4 h-4" id="settings-notify-weekly" type="checkbox"/>
+Weekly performance summary
+</label>
+</div>
+<div class="flex items-center gap-unit-md">
+<button class="bg-secondary text-on-secondary font-label-mono text-label-mono px-unit-lg py-unit-sm rounded-lg hover:brightness-110 transition-all" id="save-settings-btn" type="submit">Save changes</button>
+<span class="font-label-mono text-caption text-secondary hidden" id="settings-status" role="status">Saved ✓</span>
+</div>
+</form>
 </div>
 </div>
 </main>

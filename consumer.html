@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<title>For Homeowners — T2B Engine</title>
+<meta name="description" content="Get a fast, honest roofing estimate from licensed contractors. Start by texting us."/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant"><div class="h-16 max-w-container-max mx-auto px-gutter-desktop flex items-center justify-between"><div class="flex items-center gap-unit-md"><img alt="T2B Chevron Logo" class="h-8 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-headline-h3 tracking-tight text-on-surface">T2B ENGINE</span></div><nav class="hidden md:flex items-center gap-unit-xl"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Overview</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-unit-md"><a class="px-unit-md py-unit-xs text-caption font-medium border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all" data-path="login" href="#">Sign In</a><a class="px-unit-md py-unit-xs text-caption font-medium bg-secondary text-on-secondary rounded-lg shadow-[0_0_15px_rgba(65,229,117,0.12)] hover:brightness-110 transition-all" data-path="pipeline" href="#">Launch App</a><div class="avatar">CR</div></div></div></header><main class="w-full pt-16 bg-background"><div class="flex flex-col w-full">
+<!-- Trust Bar -->
+<div class="w-full bg-surface-container-lowest flex items-center justify-center gap-unit-lg py-unit-sm px-gutter-desktop shadow-sm relative z-10">
+<div class="flex items-center gap-unit-md flex-wrap justify-center text-center">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Licensed &amp; insured roofers in your area</span>
+<span class="text-on-surface-variant opacity-50 hidden md:inline">|</span>
+<span class="font-label-mono text-label-mono text-secondary">Lic. #TX-XXXXXX</span>
+<span class="text-on-surface-variant opacity-50 hidden md:inline">|</span>
+<span class="font-label-mono text-label-mono text-tertiary flex items-center gap-unit-xs">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        4.8
+      </span>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="w-full max-w-container-max mx-auto px-gutter-desktop pt-unit-xl pb-unit-md">
+<h1 class="font-headline-h1 text-headline-h1 text-on-surface max-w-4xl tracking-tight">
+      Your roof is leaking.<br/>
+<span class="text-secondary drop-shadow-[0_0_15px_rgba(0,0,0,0.35)]">A roofer will text you back in under 5 minutes.</span>
+</h1>
+</section>
+<!-- Main Content Layout -->
+<section class="w-full max-w-container-max mx-auto px-gutter-desktop pb-unit-xl grid grid-cols-1 lg:grid-cols-12 gap-unit-xl items-start">
+<!-- Form Column -->
+<div class="lg:col-span-7 flex justify-start">
+<div class="w-full max-w-[560px] bg-surface-low rounded-xl shadow-2xl relative overflow-hidden flex flex-col transition-all duration-500" id="form-card">
+<!-- Progress Indicator -->
+<div class="w-full flex h-2 bg-surface-container" id="progress-bar">
+<div class="h-full bg-secondary w-1/3 transition-all duration-300" id="progress-fill"></div>
+</div>
+<div class="p-unit-lg relative" id="form-content">
+<!-- Step 1: Intent -->
+<div class="form-step active flex flex-col gap-unit-md" data-step="1">
+<h3 class="font-headline-h3 text-headline-h3 text-on-surface">What's the primary issue?</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-unit-sm">
+<button class="bg-surface-container hover:bg-surface-container-highest text-on-surface font-body-md text-body-md p-unit-md rounded-lg flex items-center justify-between transition-colors text-left group" data-issue="Active leak" onclick="selectIssue('Active leak')">
+<span>Active leak</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+<button class="bg-surface-container hover:bg-surface-container-highest text-on-surface font-body-md text-body-md p-unit-md rounded-lg flex items-center justify-between transition-colors text-left group" data-issue="Storm damage" onclick="selectIssue('Storm damage')">
+<span>Storm damage</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+<button class="bg-surface-container hover:bg-surface-container-highest text-on-surface font-body-md text-body-md p-unit-md rounded-lg flex items-center justify-between transition-colors text-left group" data-issue="Old shingles" onclick="selectIssue('Old shingles')">
+<span>Old shingles</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+<button class="bg-surface-container hover:bg-surface-container-highest text-on-surface font-body-md text-body-md p-unit-md rounded-lg flex items-center justify-between transition-colors text-left group" data-issue="Getting quotes" onclick="selectIssue('Getting quotes')">
+<span>Getting quotes</span>
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+</div>
+</div>
+<!-- Step 2: Details -->
+<div class="form-step hidden flex flex-col gap-unit-md" data-step="2">
+<h3 class="font-headline-h3 text-headline-h3 text-on-surface">Property Details</h3>
+<div class="flex flex-col gap-unit-sm">
+<label class="font-label-mono text-label-mono text-on-surface-variant">Roof Size &amp; Age</label>
+<div class="grid grid-cols-2 gap-unit-sm">
+<select class="bg-surface-container text-on-surface p-unit-sm rounded-lg font-body-md text-body-md appearance-none outline-none focus:bg-surface-container-highest cursor-pointer" id="roof-size">
+<option>Under 1,500 sq ft</option>
+<option>1,500 - 3,000 sq ft</option>
+<option>Over 3,000 sq ft</option>
+</select>
+<select class="bg-surface-container text-on-surface p-unit-sm rounded-lg font-body-md text-body-md appearance-none outline-none focus:bg-surface-container-highest cursor-pointer" id="roof-age">
+<option>0-10 years</option>
+<option>10-20 years</option>
+<option>20+ years / Unknown</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-unit-sm mt-unit-sm">
+<label class="font-label-mono text-label-mono text-on-surface-variant">Upload Photo (Optional)</label>
+<div class="w-full bg-surface-container-lowest hover:bg-surface-container p-unit-lg rounded-lg flex flex-col items-center justify-center gap-unit-xs cursor-pointer transition-colors text-center border-2 border-dashed border-outline-variant/30">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Drag &amp; drop or click to browse</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-unit-md">
+<button class="text-on-surface-variant font-label-mono text-label-mono hover:text-on-surface transition-colors uppercase tracking-wider" onclick="prevStep()">Back</button>
+<button class="bg-secondary text-on-secondary font-label-mono text-label-mono px-unit-lg py-unit-sm rounded-lg hover:brightness-110 transition-all uppercase tracking-wider shadow-[0_0_20px_rgba(65,229,117,0.12)]" onclick="nextStep()">Continue</button>
+</div>
+</div>
+<!-- Step 3: Contact -->
+<div class="form-step hidden flex flex-col gap-unit-md" data-step="3">
+<h3 class="font-headline-h3 text-headline-h3 text-on-surface">Where should we send the estimate?</h3>
+<div class="grid grid-cols-1 gap-unit-sm">
+<input class="w-full bg-surface-container text-on-surface p-unit-sm rounded-lg font-body-md text-body-md placeholder-on-surface-variant/50 outline-none focus:bg-surface-container-highest transition-colors" placeholder="Full Name" type="text" id="full-name" name="name" autocomplete="name" required/>
+<div class="grid grid-cols-2 gap-unit-sm">
+<input class="w-full bg-surface-container text-on-surface p-unit-sm rounded-lg font-body-md text-body-md placeholder-on-surface-variant/50 outline-none focus:bg-surface-container-highest transition-colors" placeholder="Phone Number" type="tel" id="phone" name="phone" autocomplete="tel" required/>
+<input class="w-full bg-surface-container text-on-surface p-unit-sm rounded-lg font-body-md text-body-md placeholder-on-surface-variant/50 outline-none focus:bg-surface-container-highest transition-colors" placeholder="ZIP Code" type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric"/>
+</div>
+</div>
+<label class="flex items-start gap-unit-sm mt-unit-xs cursor-pointer group">
+<input type="checkbox" id="consent-checkbox" name="consent" class="mt-1 w-4 h-4 accent-secondary bg-surface-container cursor-pointer" required/>
+<span class="font-caption text-caption text-on-surface-variant group-hover:text-on-surface transition-colors" id="consent-copy">By checking this box, I consent to receive automated text messages from local roofers. Consent is not a condition of purchase.</span>
+</label>
+<div class="flex justify-between items-center mt-unit-md">
+<button class="text-on-surface-variant font-label-mono text-label-mono hover:text-on-surface transition-colors uppercase tracking-wider" onclick="prevStep()">Back</button>
+<button class="bg-secondary text-on-secondary font-label-mono text-label-mono px-unit-lg py-unit-sm rounded-lg hover:brightness-110 transition-all uppercase tracking-wider shadow-[0_0_20px_rgba(0,0,0,0.35)] flex items-center gap-unit-xs" id="submit-button" onclick="submitForm()">
+                Dispatch Request
+                <svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+</button>
+</div>
+</div>
+<!-- Success State -->
+<div class="form-step hidden flex flex-col items-center justify-center text-center gap-unit-md py-unit-xl" id="success-state">
+<div class="w-16 h-16 rounded-full bg-secondary/20 flex items-center justify-center mb-unit-sm animate-[pulse_2s_ease-in-out_infinite]">
+<svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h2 class="font-headline-h2 text-headline-h2 text-on-surface">Sent. A roofer will text you within 5 minutes.</h2>
+<div class="mt-unit-sm bg-surface-container px-unit-md py-unit-xs rounded-full">
+<span class="font-label-mono text-label-mono text-secondary" id="success-timing">Request received</span>
+</div>
+</div>
+<!-- Already-received State: this phone already has a request. Not a success, not a failure. -->
+<div class="form-step hidden flex flex-col items-center justify-center text-center gap-unit-md py-unit-xl" id="already-state">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center mb-unit-sm">
+<svg class="w-8 h-8 text-on-surface-variant" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+</div>
+<h2 class="font-headline-h2 text-headline-h2 text-on-surface">We already have your request.</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">This phone number is already on file, so we did not send it again.</p>
+</div>
+<!-- Error State: shown ONLY when the request did not succeed. -->
+<div class="form-step hidden flex flex-col items-center justify-center text-center gap-unit-md py-unit-xl" id="error-state" role="alert">
+<div class="w-16 h-16 rounded-full bg-error-container flex items-center justify-center mb-unit-sm">
+<svg class="w-8 h-8 text-on-error-container" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+</div>
+<h2 class="font-headline-h2 text-headline-h2 text-on-surface">We could not send your request.</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="error-message">Please try again.</p>
+<button class="text-on-surface font-label-mono text-label-mono hover:text-secondary transition-colors uppercase tracking-wider" onclick="retryForm()">Try again</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Info Column -->
+<div class="lg:col-span-5 flex flex-col gap-unit-lg">
+<!-- Mock Chat Preview -->
+<div class="bg-surface-mid rounded-xl p-unit-md shadow-lg flex flex-col gap-unit-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 p-unit-sm">
+<div class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_#41e575] animate-pulse"></div>
+</div>
+<div class="flex items-center gap-unit-sm mb-unit-xs border-b border-surface-highest pb-unit-sm">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+<span class="font-label-mono text-label-mono text-on-surface tracking-widest uppercase text-xs">System Dispatch</span>
+</div>
+<div class="flex flex-col gap-unit-sm">
+<div class="self-start bg-surface-container-high text-on-surface font-body-sm text-body-sm px-unit-md py-unit-sm rounded-lg rounded-tl-none max-w-[85%] shadow-sm">
+            Hi, this is Mike with Local Roofing. I saw your request for an estimate. Are you available for a quick call?
+          </div>
+<div class="self-end bg-inverse-primary text-on-primary-container font-body-sm text-body-sm px-unit-md py-unit-sm rounded-lg rounded-tr-none max-w-[85%] shadow-sm opacity-50">
+            Yes, you can call me now.
+          </div>
+</div>
+</div>
+<!-- Transparency Card -->
+<div class="bg-surface-container-lowest rounded-xl p-unit-md shadow-md flex items-start gap-unit-md">
+<div class="mt-1">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+</div>
+<div class="flex flex-col gap-unit-xs">
+<h4 class="font-headline-h3 text-body-md font-bold text-on-surface">Instant Connection</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Our routing engine bypasses traditional call centers, placing your details directly into the hands of an available, verified local contractor in real-time.</p>
+</div>
+</div>
+<!-- Insurance Callout -->
+<div class="bg-tertiary-container/10 rounded-xl p-unit-md flex items-center gap-unit-md relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-r from-tertiary/10 to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-tertiary/20 flex items-center justify-center shrink-0 z-10">
+<svg class="w-4 h-4 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+</div>
+<div class="flex flex-col z-10">
+<span class="font-label-mono text-label-mono text-tertiary uppercase tracking-wider mb-1">Insurance Claims Welcome</span>
+<span class="font-body-sm text-body-sm text-on-surface">Over 60% of our network specializes in navigating complex storm damage and insurance paperwork.</span>
+</div>
+</div>
+</div>
+</section>
+
+</div></main><footer class="w-full bg-surface-container-lowest py-unit-xl border-t border-outline-variant"><div class="max-w-container-max mx-auto px-gutter-desktop grid grid-cols-1 md:grid-cols-4 gap-unit-xl"><div class="col-span-1 md:col-span-2 flex flex-col gap-unit-md"><div class="flex items-center gap-unit-sm"><img alt="T2B Chevron Logo" class="h-6 w-auto object-contain" src="assets/logo.svg"/><span class="font-headline-h3 text-body-md font-bold text-on-surface">T2B ENGINE</span></div><p class="text-caption text-on-surface-variant max-w-xs">High-performance industrial data processing for autonomous intelligence ecosystems.</p></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Navigation</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Documentation</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="#">API Status</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Changelog</a></div><div class="flex flex-col gap-unit-sm"><h4 class="text-label-mono text-on-surface font-bold uppercase tracking-wider">Legal</h4><a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Privacy Policy</a><a class="text-caption text-on-surface-variant hover:text-secondary" href="#">Terms of Service</a></div></div><div class="max-w-container-max mx-auto px-gutter-desktop mt-unit-xl pt-unit-md border-t border-outline-variant/30 text-center text-caption text-on-surface-variant">© 2024 T2B Engine. Technical Industrial Protocol.</div></footer><script type="module" src="assets/js/consumer.js"></script>
+<script src="assets/demo-mock.js"></script>
+</body></html>
